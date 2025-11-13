@@ -1,0 +1,11 @@
+.header {
+  margin-top: 40px;
+}
+.header h1 {
+  font-size: 2.5rem;
+  color: #facc15;
+}
+.header p {
+  color: #aaa;
+  font-size: 1rem;
+}
